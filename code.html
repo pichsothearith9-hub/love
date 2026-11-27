@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thank You! 💖</title>   
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+        <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.page2 {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffe0eb,
+        #ffc2d8,
+        #fff0f5,
+        #ffb6cc
+    );
+
+    background-size: 300% 300%;
+    animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Main Card */
+.card {
+    width: 100%;
+    max-width: 500px;
+    min-height: 650px;
+    padding: 35px 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+
+    border: 1px solid white;
+    border-radius: 30px;
+
+    box-shadow: 0 20px 60px rgba(190, 24, 93, 0.18);
+
+    position: relative;
+    z-index: 2;
+
+    animation: cardAppear 1s ease;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Heart Icon */
+.heart-icon {
+    font-size: 55px;
+    margin-bottom: 10px;
+    animation: heartbeat 1.3s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* Titles */
+.card h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #e11d48;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.card h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #9d174d;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.message {
+    max-width: 350px;
+    color: #831843;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* GIF */
+.love-gif {
+    display: block;
+    width: 240px;
+    max-width: 100%;
+    margin: 0 auto 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(225, 29, 72, 0.15);
+    transition: 0.4s;
+}
+
+.love-gif:hover {
+    transform: scale(1.07);
+}
+
+/* Final Message */
+.card h3 {
+    color: #e11d48;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.footer-text {
+    color: #be185d;
+    font-size: 13px;
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+/* Back Button */
+.back-btn {
+    border: none;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #fb7185, #e11d48);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 7px 20px rgba(225, 29, 72, 0.25);
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    transform: translateY(-4px);
+}
+
+/* Floating Hearts */
+.hearts-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.floating-heart {
+    position: absolute;
+    bottom: -50px;
+    animation: floatUp linear forwards;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.9;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    body.page2 {
+        padding: 15px;
+    }
+
+    .card {
+        min-height: auto;
+        padding: 30px 18px;
+    }
+
+    .card h1 {
+        font-size: 34px;
+    }
+
+    .card h2 {
+        font-size: 17px;
+    }
+
+    .love-gif {
+        width: 210px;
+    }
+
+    .heart-icon {
+        font-size: 45px;
+    }
+}
+
+        </style>
+</head>
+
+<body class="page2">
+
+    <div class="hearts-container"></div>
+
+    <main class="card">
+
+        <div class="heart-icon">💖</div>
+
+        <h1>Yayyyy! ❤️</h1>
+
+        <h2>Thank you for clicking Yes!</h2>
+
+        <p class="message">
+            You just made my heart so happy! 🥰
+            <br>
+            I promise to make you smile every day.
+        </p>
+
+        <img src="https://i.pinimg.com/originals/25/b7/2a/25b72a5d86f11946bfc65fd56007a7f0.gif" alt="Cute love gif"
+            class="love-gif">
+
+        <h3>You're my favorite person! 💕</h3>
+
+        <p class="footer-text">Forever starts with you. ❤️</p>
+
+        <button class="back-btn" onclick="goBack()">
+            ← Back to Home
+        </button>
+
+    </main>
+
+    <script>
+        // Floating hearts animation
+        const heartsContainer = document.querySelector(".hearts-container");
+
+        function createHeart() {
+
+            const heart = document.createElement("span");
+
+            const hearts = ["❤️", "💕", "💖", "💗", "💘"];
+
+            heart.innerHTML = hearts[
+                Math.floor(Math.random() * hearts.length)
+            ];
+
+            heart.classList.add("floating-heart");
+
+            heart.style.left = Math.random() * 100 + "vw";
+
+            heart.style.animationDuration =
+                (4 + Math.random() * 4) + "s";
+
+            heart.style.fontSize =
+                (15 + Math.random() * 25) + "px";
+
+            heartsContainer.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 8000);
+        }
+
+        setInterval(createHeart, 400);
+
+        // Back to home
+        function goBack() {
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+
+</html>
